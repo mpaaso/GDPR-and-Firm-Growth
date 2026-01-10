@@ -157,11 +157,10 @@ RTI = mean(regulation_relatedness) across all tasks for that occupation
 ## Files
 
 ### Input Data
-- `ONET Task Statements.xlsx` - O*NET v30 task statements (18,796 tasks across 923 occupations)
+- `ONET Task Statements.xlsx` - O*NET v30 task statements (18,796 tasks across 923 occupations) **Note: Please download these yourself from the O*NET website**
 
 ### Scripts
-- `replicate_regindex_parallel.py` - Main replication script (parallel processing, ~7 min runtime)
-- `replicate_regindex.py` - Sequential processing version (slower, ~2 hours)
+- `99_replicate_regindex_parallel.py` - Main replication script (parallel processing, ~7 min runtime)
 
 ### Output Files
 - `RegIndex_Tasks_Detailed.xlsx` - All 18,796 tasks with:
@@ -193,11 +192,6 @@ export ANTHROPIC_API_KEY='your-api-key-here'
 python3 replicate_regindex_parallel.py
 ```
 
-### Performance
-
-- **Parallel version:** ~7 minutes (15 concurrent workers)
-- **Sequential version:** ~2 hours
-- **API calls:** 1,104 (one per matched task)
 
 ## Methodology Notes
 
